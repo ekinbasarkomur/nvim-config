@@ -78,7 +78,10 @@ return {
           map("gy", vim.lsp.buf.type_definition, "Go to type definition")
           map("gr", vim.lsp.buf.references,      "References")
           map("gi", vim.lsp.buf.implementation,  "Implementation")
-          map("K",  vim.lsp.buf.hover,           "Hover docs")
+          -- C/C++: K is the cppreference page (plugins/cppman.lua), gK this hover
+          if vim.lsp.get_client_by_id(args.data.client_id).name ~= "clangd" then
+            map("K",  vim.lsp.buf.hover,           "Hover docs")
+          end
           -- <leader>c = change the code
           map("<leader>ca", vim.lsp.buf.code_action,  "Code action")
           map("<leader>cr", vim.lsp.buf.rename,       "Rename symbol")

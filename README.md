@@ -57,6 +57,7 @@ Not under leader:
 | `U` | redo |
 | `n` / `N` | next / previous match, centred |
 | `gd` `gD` `gy` `gr` `gi` `K` | LSP: definition, declaration, type, references, implementation, hover |
+| `K` (C/C++) | the cppreference.com page of the symbol, with examples, via cppman (`gK`: clangd's hover) |
 | `]d` `[d` `]c` `[c` `]q` `[q` | next / previous diagnostic, change, quickfix item |
 | `Tab` / `S-Tab` | next / previous buffer |
 | `<C-h/j/k/l>` | move between windows; from a terminal `<C-h>` leaves it in one key |
@@ -72,7 +73,7 @@ Not under leader:
 | UI | catppuccin, lualine, noice + nvim-notify, rainbow-delimiters, render-markdown |
 | Files | nvim-tree, telescope (+ fzf-native, file-browser), grug-far |
 | Editing | treesitter, nvim-autopairs, nvim-surround, toggleterm, supermaven |
-| Code | nvim-lspconfig, mason (+ lspconfig, tool-installer), nvim-cmp, conform, rustaceanvim, nvim-dap (+ ui, virtual-text), vim-cppman |
+| Code | nvim-lspconfig, mason (+ lspconfig, tool-installer), nvim-cmp, conform, rustaceanvim, nvim-dap (+ ui, virtual-text), cppman (`plugins/cppman.lua`, needs `pip install cppman` + `brew install groff`) |
 | Git | gitsigns, mini.diff, codediff, lazygit via toggleterm |
 | AI | claudecode.nvim |
 | Learning | which-key |
