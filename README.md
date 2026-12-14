@@ -70,7 +70,7 @@ Not under leader:
 
 | Concern | Plugin |
 | --- | --- |
-| UI | catppuccin, lualine, noice + nvim-notify, rainbow-delimiters, render-markdown |
+| UI | catppuccin, lualine, bufferline, noice + nvim-notify, rainbow-delimiters, render-markdown |
 | Files | nvim-tree, telescope (+ fzf-native, file-browser), grug-far |
 | Editing | treesitter, nvim-autopairs, nvim-surround, toggleterm, supermaven |
 | Code | nvim-lspconfig, mason (+ lspconfig, tool-installer), nvim-cmp, conform, rustaceanvim, nvim-dap (+ ui, virtual-text), cppman (`plugins/cppman.lua`, needs `pip install cppman` + `brew install groff`) |
@@ -79,7 +79,7 @@ Not under leader:
 | Learning | which-key |
 
 Deliberately absent: a chat plugin with its own API key (the agent runs in a
-terminal and talks through claudecode.nvim), snippets, bufferline.
+terminal and talks through claudecode.nvim), snippets.
 
 ## Tools it expects
 

@@ -49,7 +49,22 @@ return {
     },
   },
 
-  -- Buffer tabs
+  -- Buffer tabs: every open file along the top, Tab / S-Tab to move between them
+  {
+    "akinsho/bufferline.nvim",
+    version = "*",
+    dependencies = { "nvim-tree/nvim-web-devicons" },
+    opts = {
+      options = {
+        mode = "buffers",
+        diagnostics = "nvim_lsp",
+        always_show_bufferline = true,
+        offsets = {
+          { filetype = "NvimTree", text = "File Explorer", text_align = "center", separator = true },
+        },
+      },
+    },
+  },
 
   -- Notifications
   {
